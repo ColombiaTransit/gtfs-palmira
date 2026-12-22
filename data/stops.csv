@@ -1,0 +1,167 @@
+stop_id,stop_name,lat,lon,source
+e-buenos-aires-1,Buenos Aires,3.527111,-76.274005,estimated
+e-calle-10-con-diagonal-30-1,Calle 10 con Diagonal 30,3.509414,-76.301709,estimated
+e-calle-10-con-diagonal-30c-1,Calle 10 con Diagonal 30C,3.509608,-76.302551,estimated
+e-calle-10-con-diagonal-31-1,Calle 10 con Diagonal 31,3.509441,-76.303973,estimated
+e-calle-10-con-diagonal-32-1,Calle 10 con Diagonal 32,3.509490,-76.304416,estimated
+e-calle-11-con-carrera-25-1,Calle 11 con Carrera 25,3.509940,-76.298619,estimated
+e-calle-11-con-carrera-27-sur-1,Calle 11 con Carrera 27 Sur,3.510263,-76.299880,estimated
+e-calle-11-con-carrera-27a-1,Calle 11 con Carrera 27A,3.510402,-76.301009,estimated
+e-calle-12-con-carrera-25-1,Calle 12 con Carrera 25,3.510956,-76.298410,estimated
+e-calle-12a-con-carrera-26b-1,Calle 12A con Carrera 26B,3.511640,-76.299721,estimated
+e-calle-14-con-carrera-26-1,Calle 14 con Carrera 26,3.513099,-76.299206,estimated
+e-calle-23-con-carrera-29-1,Calle 23 con Carrera 29 (Palacio de Justicia),3.521147,-76.300829,estimated
+e-calle-26-cerca-de-carrera-44-1,Calle 26 con Carrera 44,3.525497,-76.314339,estimated
+e-calle-26-con-carrera-36-1,Calle 26 con Carrera 36,3.525035,-76.307656,estimated
+e-calle-26-con-carrera-39-1,Calle 26 con Carrera 39,3.525105,-76.310266,estimated
+e-calle-26-con-carrera-42-1,Calle 26 con Carrera 42,3.525205,-76.312509,estimated
+e-calle-27-con-carrera-31-1,Calle 27 con Carrera 31,3.524853,-76.302239,estimated
+e-calle-27-con-carrera-33a-1,Calle 27 con Carrera 33A (Estación del Ferrocarril),3.525192,-76.304699,estimated
+e-calle-28-con-carrera-30-1,Calle 28 con Carrera 30 (Colegio San Vicente),3.525600,-76.300891,estimated
+e-calle-28-con-carrera-33-1,Calle 28 con Carrera 33,3.525995,-76.303391,estimated
+e-calle-29-con-carrera-23-1,Calle 29 con Carrera 23,3.525500,-76.295028,estimated
+e-calle-29-con-carrera-30-1,Calle 29 con Carrera 30 (Catedral),3.526343,-76.301029,estimated
+e-calle-29-con-carrera-33-1,Calle 29 con Carrera 33,3.526722,-76.303589,estimated
+e-calle-31-con-carrera-27-1,Calle 31 con Carrera 27 (Bomberos),3.527875,-76.297792,estimated
+e-calle-31-con-carrera-30-1,Calle 31 con Carrera 30 (Parque Bolívar),3.528218,-76.300451,estimated
+e-calle-31-con-carrera-32-1,Calle 31 con Carrera 32,3.528521,-76.302242,estimated
+e-calle-31-con-carrera-34-1,Calle 31 con Carrera 34,3.528860,-76.304508,estimated
+e-calle-31-con-carrera-35-1,Calle 31 con Carrera 35,3.529009,-76.305594,estimated
+e-calle-31-con-carrera-37-1,Calle 31 con Carrera 37,3.529203,-76.307072,estimated
+e-calle-31-con-carrera-38a-1,Calle 31 con Carrera 38A,3.529375,-76.308362,estimated
+e-calle-31-con-carrera-39-1,Calle 31 con Carrera 39,3.529466,-76.309022,estimated
+e-calle-31-con-carrera-44-1,Calle 31 con Carrera 44,3.529942,-76.314714,estimated
+e-calle-31-con-carrera-45a-1,Calle 31 con Carrera 45A,3.529534,-76.315383,estimated
+e-calle-32-con-carrera-2-este-1,Calle 32 con Carrera 2 Este,3.526478,-76.276816,estimated
+e-calle-35-con-carrera-1a-este-1,Calle 35 con Carrera 1A Este,3.531247,-76.276906,estimated
+e-calle-35-con-carrera-41-1,Calle 35 con Carrera 41,3.532318,-76.311236,estimated
+e-calle-36-con-carrera-12-1,Calle 36 con Carrera 12,3.532476,-76.284949,estimated
+e-calle-36-con-carrera-15-1,Calle 36 con Carrera 15,3.532144,-76.287399,estimated
+e-calle-36-con-carrera-18-1,Calle 36 con Carrera 18,3.531820,-76.289810,estimated
+e-calle-36-con-carrera-21-1,Calle 36 con Carrera 21,3.532001,-76.292449,estimated
+e-calle-36-con-carrera-3-1,Calle 36 con Carrera 3,3.533424,-76.279768,estimated
+e-calle-36-con-carrera-30-1,Calle 36 con Carrera 30,3.533023,-76.299810,estimated
+e-calle-36-con-carrera-39-1,Calle 36 con Carrera 39,3.533371,-76.309087,estimated
+e-calle-36-con-carrera-7-1,Calle 36 con Carrera 7,3.533276,-76.280472,estimated
+e-calle-36-con-carrera-9-1,Calle 36 con Carrera 9,3.532850,-76.282327,estimated
+e-calle-37-con-carrera-13-1,Calle 37 con Carrera 13,3.533417,-76.285622,estimated
+e-calle-37-con-carrera-16-1,Calle 37 con Carrera 16,3.533059,-76.288073,estimated
+e-calle-37-con-carrera-19-1,Calle 37 con Carrera 19,3.532794,-76.290399,estimated
+e-calle-37-con-carrera-22-1,Calle 37 con Carrera 22,3.532967,-76.292902,estimated
+e-calle-37-con-carrera-25-1,Calle 37 con Carrera 25,3.533261,-76.295132,estimated
+e-calle-37-con-carrera-9a-1,Calle 37 con Carrera 9A,3.533857,-76.282632,estimated
+e-calle-40-con-carrera-27-1,Calle 40 con Carrera 27,3.536213,-76.296659,estimated
+e-calle-41-con-carrera-42-1,Calle 41 con Carrera 42,3.537751,-76.312984,estimated
+e-calle-41-con-carrera-43-1,Calle 41 con Carrera 43,3.537804,-76.314056,estimated
+e-calle-42-con-carrera-27-1,Calle 42 con Carrera 27,3.537944,-76.296071,estimated
+e-calle-44-con-carrera-29-1,Calle 44 con Carrera 29,3.539451,-76.297731,estimated
+e-calle-44-con-carrera-32-1,Calle 44 con Carrera 32,3.539830,-76.300602,estimated
+e-calle-47-con-carrera-28-1,Calle 47 con Carrera 28,3.542241,-76.296424,estimated
+e-calle-6-cerca-de-carrera-31c-1,Calle 6 con Carrera 31C,3.503310,-76.309420,estimated
+e-calle-6-con-carrera-29-1,Calle 6 con Carrera 29,3.505761,-76.303114,estimated
+e-calle-6-con-carrera-30-1,Calle 6 con Carrera 30,3.505663,-76.305147,estimated
+e-calle-6-con-carrera-30-2,Calle 6 con Carrera 30,3.505840,-76.304864,estimated
+e-calle-6-con-carrera-30e-1,Calle 6 con Carrera 30E,3.505764,-76.307226,estimated
+e-calle-6-con-carrera-33-1,Calle 6 con Carrera 33,3.506010,-76.308414,estimated
+e-calle-65-con-calle-64-1,Calle 65 con Diagonal 59A,3.554197,-76.301402,estimated
+e-calle-65-con-carrera-30-1,Calle 65 con Carrera 30,3.553746,-76.296315,estimated
+e-calle-65-con-carrera-31c-1,Calle 65 con Carrera 31C,3.554662,-76.298924,estimated
+e-calle-70-con-carrera-28-1,Calle 70 con Carrera 28,3.557300,-76.291399,estimated
+e-calle-70-con-carrera-29-1,Calle 70 con Carrera 29,3.557586,-76.293278,estimated
+e-carrera-1-con-calle-32c-1,Carrera 1 con Calle 32C,3.527940,-76.277355,estimated
+e-carrera-1-con-calle-35-1,Carrera 1 con Calle 35,3.530974,-76.277204,estimated
+e-carrera-23-con-calle-32-1,Carrera 23 con Calle 32,3.528130,-76.294456,estimated
+e-carrera-23-con-calle-35-1,Carrera 23 con Calle 35,3.531270,-76.293974,estimated
+e-carrera-25-con-calle-41-1,Carrera 25 con Calle 41,3.536640,-76.294659,estimated
+e-carrera-26-con-calle-32a-1,Carrera 26 con Calle 32A,3.529382,-76.296902,estimated
+e-carrera-26-con-calle-35-1,Carrera 26 con Calle 35,3.531900,-76.296462,estimated
+e-carrera-27-con-calle-45b-1,Carrera 27 con Calle 45B,3.540281,-76.295814,estimated
+e-carrera-28-con-calle-14-1,Carrera 28 con Calle 14,3.513161,-76.300980,estimated
+e-carrera-28-con-calle-15-1,Carrera 28 con Calle 15,3.514239,-76.300901,estimated
+e-carrera-28-con-calle-17-1,Carrera 28 con Calle 17,3.516060,-76.300445,estimated
+e-carrera-28-con-calle-18-1,Carrera 28 con Calle 18,3.517115,-76.300489,estimated
+e-carrera-28-con-calle-21-1,Carrera 28 con Calle 21,3.519680,-76.300106,estimated
+e-carrera-28-con-calle-29-1,Carrera 28 con Calle 29,3.526260,-76.299115,estimated
+e-carrera-28-con-calle-32-1,Carrera 28 con Calle 32,3.528980,-76.298692,estimated
+e-carrera-28-con-calle-35-1,Carrera 28 con Calle 35,3.532149,-76.298207,estimated
+e-carrera-28-con-calle-38-1,Carrera 28 con Calle 38,3.534651,-76.297690,estimated
+e-carrera-28-con-calle-46-1,Carrera 28 con Calle 46,3.541379,-76.296826,estimated
+e-carrera-28-con-calle-48a-1,Carrera 28 con Calle 48A,3.544085,-76.296462,estimated
+e-carrera-28-con-calle-54-1,Carrera 28 con Calle 54,3.546811,-76.295887,estimated
+e-carrera-28-con-calle-57-1,Carrera 28 con Calle 57,3.545459,-76.296009,estimated
+e-carrera-28-con-calle-58-1,Carrera 28 con Calle 58,3.548920,-76.294999,estimated
+e-carrera-28-con-calle-65-1,Carrera 28 con Calle 65,3.552337,-76.293612,estimated
+e-carrera-28-con-calle-66-1,Carrera 28 con Calle 66,3.553407,-76.293052,estimated
+e-carrera-28-con-calle-69-1,Carrera 28 con Calle 69,3.555638,-76.291982,estimated
+e-carrera-28-con-diagonal-28-1,Carrera 28 con Diagonal 28,3.550460,-76.294166,estimated
+e-carrera-28-con-diagonal-28-2,Carrera 28 con Diagonal 28,3.550943,-76.294203,estimated
+e-carrera-28-con-diagonal-28b-1,Carrera 28 con Diagonal 28B,3.548074,-76.295130,estimated
+e-carrera-29-con-calle-19-1,Carrera 29 con Calle 19,3.517781,-76.301131,estimated
+e-carrera-29-con-calle-22-1,Carrera 29 con Calle 22 (Palacio de Justicia),3.520250,-76.300776,estimated
+e-carrera-29-con-calle-25-1,Carrera 29 con Calle 25,3.522741,-76.300448,estimated
+e-carrera-29-con-calle-28-1,Carrera 29 con Calle 28 (Colegio San Vicente),3.525281,-76.300122,estimated
+e-carrera-29-con-calle-31-1,Carrera 29 con Calle 31 (Parque Bolívar),3.527940,-76.299640,estimated
+e-carrera-29-con-calle-33-1,Carrera 29 con Calle 33,3.530340,-76.299255,estimated
+e-carrera-29-con-calle-36-1,Carrera 29 con Calle 36,3.532760,-76.298847,estimated
+e-carrera-3-con-calle-34a-1,Carrera 3 con Calle 34A,3.531404,-76.279604,estimated
+e-carrera-3-con-calle-35-1,Carrera 3 con Calle 35,3.531206,-76.279676,estimated
+e-carrera-30-con-calle-25-1,Carrera 30 con Calle 25,3.523160,-76.301527,estimated
+e-carrera-31-con-calle-18-1,Carrera 31 con Calle 18,3.516980,-76.303517,estimated
+e-carrera-31-con-calle-21-1,Carrera 31 con Calle 21,3.519700,-76.303028,estimated
+e-carrera-31-con-calle-24-1,Carrera 31 con Calle 24,3.522180,-76.302565,estimated
+e-carrera-31-con-calle-27-1,Carrera 31 con Calle 27,3.524730,-76.302087,estimated
+e-carrera-31-con-calle-30-1,Carrera 31 con Calle 30,3.527220,-76.301641,estimated
+e-carrera-31-con-calle-66-1,Carrera 31 con Calle 66,3.555372,-76.297095,estimated
+e-carrera-31-con-calle-69b-1,Carrera 31 con Calle 69B,3.557861,-76.295850,estimated
+e-carrera-32-con-calle-20-1,Carrera 32 con Calle 20,3.519220,-76.303890,estimated
+e-carrera-32-con-calle-23-1,Carrera 32 con Calle 23,3.521690,-76.303428,estimated
+e-carrera-32-con-calle-26-1,Carrera 32 con Calle 26,3.524220,-76.303055,estimated
+e-carrera-32-con-calle-37-1,Carrera 32 con Calle 37,3.534340,-76.301554,estimated
+e-carrera-32-con-calle-40-1,Carrera 32 con Calle 40,3.537130,-76.301138,estimated
+e-carrera-32-con-diagonal-30-1,Carrera 32 con Diagonal 30 (Patio Tupal),3.516389,-76.304878,estimated
+e-carrera-33a-con-calle-28-1,Carrera 33A con Calle 28 (Estación del Ferrocarril),3.525963,-76.304479,estimated
+e-carrera-33a-con-calle-30-1,Carrera 33A con Calle 30 (Expreso Palmira),3.527512,-76.304385,estimated
+e-carrera-34a-con-diagonal-62-1,Carrera 34A con Diagonal 62,3.557611,-76.301915,estimated
+e-carrera-35-con-calle-27-1,Carrera 35 con Calle 27 (CAI Olímpico),3.525680,-76.306205,estimated
+e-carrera-35-con-calle-31-1,Carrera 35 con Calle 31,3.529081,-76.305746,estimated
+e-carrera-37-con-calle-32-1,Carrera 37 con Calle 32,3.530270,-76.307017,estimated
+e-carrera-38-con-calle-34-1,Carrera 38 con Calle 34,3.532157,-76.307899,estimated
+e-carrera-38-con-calle-35-1,Carrera 38 con Calle 35,3.532683,-76.307921,estimated
+e-carrera-40-con-carrera-33-1,Carrera 34 con Diagonal 60,3.555489,-76.302600,estimated
+e-carrera-41-con-calle-36a-1,Carrera 41 con Calle 36A,3.533815,-76.311427,estimated
+e-carrera-41-con-calle-38-1,Carrera 41 con Calle 38 (Parque del Prado),3.534935,-76.311365,estimated
+e-carrera-41-con-calle-39a-1,Carrera 41 con Calle 39A,3.536585,-76.311453,estimated
+e-carrera-41-con-calle-41-1,Carrera 41 con Calle 41,3.537685,-76.311401,estimated
+e-carrera-44-con-calle-33a-1,Carrera 44 con Calle 33A,3.531436,-76.314986,estimated
+e-carrera-44-con-calle-35-1,Carrera 44 con Calle 35,3.532045,-76.314834,estimated
+e-carrera-44-con-calle-36-1,Carrera 44 con Calle 36,3.533435,-76.315049,estimated
+e-carrera-44-con-calle-38-1,Carrera 44 con Calle 38,3.534396,-76.314915,estimated
+e-carrera-44-con-calle-39-1,Carrera 44 con Calle 39,3.536045,-76.315041,estimated
+e-carrera-44-con-calle-40a-1,Carrera 44 con Calle 40A,3.537135,-76.315001,estimated
+e-carrera-45a-cerca-de-calle-26-1,Carrera 45A (Llanogrande),3.527320,-76.315305,estimated
+e-carrera-5-este-con-calle-34-1,Carrera 5 Este con Calle 34,3.530216,-76.275106,estimated
+e-cerca-de-calle-31-1,Llanogrande (Occidente),3.528073,-76.318472,estimated
+e-cerca-de-carrera-45a-1,Llanogrande (Sur),3.526673,-76.316118,estimated
+e-cerca-de-diagonal-29-1,Calle 10A con Diagonal 29,3.509127,-76.302931,estimated
+e-chapinero-sur-1,Chapinero Sur,3.506393,-76.312842,estimated
+e-diagonal-29-con-calle-6-1,Diagonal 29 con Calle 6,3.505807,-76.302039,estimated
+e-diagonal-29-con-transversal-7b-1,Diagonal 29 con Transversal 7B,3.506918,-76.301904,estimated
+e-diagonal-29-con-transversal-8-1,Diagonal 29 con Transversal 8,3.508114,-76.302631,estimated
+e-diagonal-30-con-calle-11-1,Diagonal 30 con Calle 11,3.511114,-76.302414,estimated
+e-diagonal-30-con-calle-13-1,Diagonal 30 con Calle 13,3.512006,-76.302796,estimated
+e-diagonal-30-con-calle-14a-1,Diagonal 30 con Calle 14A,3.513990,-76.303679,estimated
+e-diagonal-30-con-calle-15-1,Diagonal 30 con Calle 15,3.514289,-76.303764,estimated
+e-diagonal-30-con-carrera-30-1,Diagonal 30 con Carrera 30,3.512245,-76.302735,estimated
+e-diagonal-30-con-carrera-30-2,Diagonal 30 con Carrera 30,3.511989,-76.302620,estimated
+e-diagonal-4-con-carrera-32-1,Diagonal 4 con Carrera 32,3.505182,-76.314074,estimated
+e-diagonal-4c-con-carrera-31d-1,Diagonal 4C con Carrera 31D,3.503481,-76.311191,estimated
+e-diagonal-4d-con-transversal-31c-1,Diagonal 4D con Transversal 31C,3.504745,-76.311533,estimated
+e-diagonal-65-con-carrera-32-1,Diagonal 65 con Carrera 32,3.556661,-76.298366,estimated
+e-diagonal-65-con-carrera-33-1,Diagonal 65 con Carrera 33,3.558222,-76.299416,estimated
+e-sesquicentenario-1,Sesquicentenario,3.516233,-76.304932,estimated
+e-transversal-31b-con-carrera-31c-1,Transversal 31B con Carrera 31C,3.504979,-76.310349,estimated
+e-transversal-31d-con-diagonal-4b-1,Transversal 31D con Diagonal 4B,3.504568,-76.312420,estimated
+e-transversal-31e-con-diagonal-4-1,Transversal 31E con Diagonal 4,3.504792,-76.313551,estimated
+e-zamorano-1,Zamorano,3.560164,-76.300658,estimated
+osm-4417102192,Calle 31 con Carrera 41,3.529955,-76.311714,osm
+osm-4417139335,Calle 29 con Carrera 27,3.525874,-76.297961,osm
